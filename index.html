@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>龙鳞装 · 线上特展｜展卷成鳞，收卷成风</title>
+<meta name="description" content="龙鳞装线上特展：一卷始于唐代的装帧技艺，展卷如龙鳞舒开，收卷如旋风回旋。可亲手展卷、逐叶翻阅，走近故宫博物院藏孤本《刊谬补缺切韵》。">
+<meta name="theme-color" content="#10171A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23A6372B'/%3E%3Ctext x='32' y='46' font-size='42' text-anchor='middle' fill='%23F4EEE0' font-family='serif'%3E鳞%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="is-loading">
+
+<!-- 开卷加载 -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-inner">
+    <div class="loader-seal">鳞</div>
+    <div class="loader-text">展卷中</div>
+    <div class="loader-track"><span></span></div>
+  </div>
+</div>
+<noscript><style>.loader{display:none!important}body.is-loading{overflow:auto!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
+
+<a class="skip-link" href="#form">跳到正文</a>
+
+<!-- 页眉 -->
+<header class="site-head" id="siteHead">
+  <a class="brand" href="#prologue" aria-label="龙鳞装线上特展 · 回到卷首">
+    <span class="brand-seal" aria-hidden="true">鳞</span>
+    <span class="brand-text"><b>龙鳞装</b><i>线上特展</i></span>
+  </a>
+  <div class="head-right">
+    <span class="head-tag">唐代装帧技艺 · 数字记录</span>
+    <button class="sound-btn" id="soundBtn" type="button" aria-pressed="true" aria-label="开启或关闭声音" title="声音：开">
+      <svg class="ico-on" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.2L12 5.6v12.8L7.2 14.5H4z"/><path d="M15.4 9.2a4 4 0 0 1 0 5.6"/><path d="M17.8 6.8a7.4 7.4 0 0 1 0 10.4"/></svg>
+      <svg class="ico-off" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.2L12 5.6v12.8L7.2 14.5H4z"/><path d="M16 9.6l5 4.8M21 9.6l-5 4.8"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- 侧边卷签导航 -->
+<nav class="rail" id="rail" aria-label="展厅导航">
+  <a href="#prologue" data-nav="prologue" class="on"><i>序</i><span>卷首</span></a>
+  <a href="#form" data-nav="form"><i>形</i><span>何为龙鳞装</span></a>
+  <a href="#history" data-nav="history"><i>史</i><span>千年流转</span></a>
+  <a href="#relic" data-nav="relic"><i>珍</i><span>一卷孤本</span></a>
+  <a href="#craft" data-nav="craft"><i>工</i><span>鳞从何来</span></a>
+  <a href="#legacy" data-nav="legacy"><i>承</i><span>当代鳞光</span></a>
+  <a href="#coda" data-nav="coda"><i>跋</i><span>创作说明</span></a>
+</nav>
+
+<main id="main">
+
+<!-- ═══════════════ 序厅 ═══════════════ -->
+<section class="hero" id="prologue" aria-labelledby="heroTitle">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="hero-glow"></div>
+    <div class="hero-watermark">鳞</div>
+    <div class="hero-columns"></div>
+  </div>
+
+  <div class="hero-head">
+    <div class="hero-copy">
+      <p class="eyebrow hero-eyebrow"><span class="eyebrow-rule"></span>非物质文化遗产 · 数字记录展</p>
+      <h1 class="hero-title" id="heroTitle">
+        <span class="ht-main" aria-label="龙鳞装">
+          <span class="ht-ch"><span>龙</span></span>
+          <span class="ht-ch"><span>鳞</span></span>
+          <span class="ht-ch"><span>装</span></span>
+        </span>
+        <span class="ht-seal" aria-hidden="true"><b>唐</b><i>制</i></span>
+      </h1>
+      <p class="hero-en">DRAGON&nbsp;SCALE&nbsp;BINDING&nbsp;&nbsp;·&nbsp;&nbsp;TANG&nbsp;DYNASTY</p>
+      <p class="hero-lead">它是一卷书，却可以一叶一叶地读。<br>收起来，是一卷素纸；<br>展开时，如龙鳞次第舒开，风过鳞动。</p>
+    </div>
+    <div class="hero-poem" aria-label="题句：展卷成鳞，鳞次相积；收卷成风，风回千年。">
+      <p>展卷成鳞，鳞次相积</p>
+      <p>收卷成风，风回千年</p>
+      <span class="poem-sig">题龙鳞装</span>
+    </div>
+  </div>
+
+  <!-- 互动书卷 -->
+  <div class="stage-wrap">
+    <div class="stage" id="stage" tabindex="0" role="application"
+         aria-label="互动龙鳞装书卷。拖动或按左右方向键展卷合卷，点击书叶或按回车逐叶翻阅。">
+      <div class="stage-inner" id="stageInner">
+        <div class="reel" id="reel">
+          <div class="base-paper" id="basePaper">
+            <div class="base-brocade top"></div>
+            <div class="base-brocade bottom"></div>
+            <div class="base-tail">
+              <span class="tail-slip"><i>龍鱗</i><i>楷韻</i></span>
+            </div>
+            <div class="base-shadow" id="baseShadow"></div>
+          </div>
+          <div class="leaves" id="leaves"></div>
+        </div>
+        <div class="roller" id="roller" aria-hidden="true">
+          <span class="roller-cap top"></span>
+          <span class="roller-body"></span>
+          <span class="roller-cap bottom"></span>
+        </div>
+        <div class="roll-shell" id="rollShell" aria-hidden="true">
+          <div class="shell-brocade"></div>
+          <div class="shell-rings"></div>
+          <div class="shell-slip">
+            <span class="slip-title">刊謬補缺切韻</span>
+            <span class="slip-sub">唐寫本</span>
+            <span class="slip-seal">鱗</span>
+          </div>
+        </div>
+        <div class="wind-swirl" id="swirl" aria-hidden="true">
+          <svg viewBox="0 0 200 200" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
+            <path d="M100 100c0-14 18-18 26-8 12 15-2 36-22 36-28 0-46-24-44-52 3-36 38-58 74-50 44 10 66 58 52 102-14 44-66 68-112 50"/>
+            <path d="M100 100c2-20 28-26 40-11 15 19-2 44-26 45-33 2-58-24-56-57 2-40 40-68 82-60"/>
+          </svg>
+        </div>
+      </div>
+      <div class="stage-grab" id="stageGrab" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6"/></svg>
+      </div>
+    </div>
+
+    <div class="stage-ui">
+      <div class="leaf-caption" id="leafCaption" aria-live="polite">
+        <span class="lc-index">第 <b>01</b> 叶</span>
+        <span class="lc-sep"></span>
+        <span class="lc-tone" id="lcTone">上平声</span>
+        <span class="lc-rhyme" id="lcRhyme">东第一</span>
+        <span class="lc-note" id="lcNote">德红切 · 小韵三十一</span>
+      </div>
+      <div class="stage-controls">
+        <button class="ctl" id="btnUnroll" type="button" title="展卷（→）" aria-label="展卷">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 5v14"/><path d="M15 12H4"/><path d="M8 8l-4 4 4 4"/></svg>
+          <span>展卷</span>
+        </button>
+        <button class="ctl" id="btnFlip" type="button" title="翻一叶（空格）" aria-label="翻一叶" disabled>
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h9l5 5v11H5z"/><path d="M14 4v5h5"/><path d="M9 13c2-1.6 4-1.6 6 0"/><path d="M9 16.5c2-1.2 4-1.2 6 0"/></svg>
+          <span>翻一叶</span>
+        </button>
+        <button class="ctl" id="btnRoll" type="button" title="收卷（←）" aria-label="收卷" disabled>
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4.5h7.5a4 4 0 0 1 0 8H9.5a3.5 3.5 0 0 0 0 7H18"/><path d="M7 4.5V19"/><path d="M4.5 7.5L7 4.5l2.5 3"/></svg>
+          <span>收卷</span>
+        </button>
+      </div>
+      <p class="stage-hint" id="stageHint">按住书卷向左拖动，或点击「展卷」——看鳞片次第立起。</p>
+    </div>
+  </div>
+
+  <a class="scroll-cue" href="#form" aria-label="向下进入第一展厅">
+    <span>向下观展</span>
+    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6"/></svg>
+  </a>
+</section>
+
+<!-- ═══════════════ 第一展厅 · 何为龙鳞装 ═══════════════ -->
+<section class="section sec-form" id="form" aria-labelledby="formTitle">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <div class="sec-mark"><span class="sec-seal">形</span><span class="sec-no">第一展厅</span></div>
+      <h2 class="sec-title" id="formTitle">以卷为骨，<em>以叶为鳞</em></h2>
+      <p class="sec-sub">一种介于“卷”与“册”之间的装帧智慧</p>
+    </header>
+
+    <div class="form-grid">
+      <blockquote class="pull-quote reveal">
+        <p>“逐页翻飞，展卷至末，仍合为一卷。”</p>
+        <cite>—— 宋 · 张邦基《墨庄漫录》</cite>
+        <span class="quote-note">古人笔下的“旋风叶”，正是今日所见的龙鳞装。</span>
+      </blockquote>
+      <div class="form-text">
+        <p class="reveal lead-p">龙鳞装，又称鱼鳞装、旋风装，是唐代出现的一种书籍装帧形式。它保留着卷轴的外形，却把“翻阅”还给了读者——处在卷轴装向册页装过渡的节点上。</p>
+        <p class="reveal">做法是：以一长条厚纸作底（命纸），首页单面书写、整幅粘裱于底纸右端；其余书叶两面书写，只在右端纸边涂浆，向左逐叶错开约一厘米，鳞次相错地粘在底纸上。</p>
+        <p class="reveal">展卷时，书叶层层相叠，如龙鳞舒开，可以一叶一叶翻检；收卷时，书叶朝同一方向旋转合拢，宛如旋风，故又名“旋风装”。既缩短了卷轴的长度，又护住了书叶。</p>
+      </div>
+    </div>
+
+    <!-- 结构剖解 -->
+    <div class="anatomy reveal" id="anatomy" data-active="3">
+      <div class="anatomy-head">
+        <h3>结构剖解 <span>· 一叶如何成为一鳞</span></h3>
+        <span class="fig-no">示意 〇一</span>
+      </div>
+      <div class="anatomy-body">
+        <div class="anatomy-figure">
+          <svg class="anatomy-svg" viewBox="0 0 1080 470" role="img" aria-label="龙鳞装结构示意图：长条命纸右端粘裱首页，其余书叶只在右端纸边涂浆，向左逐叶错开约一厘米粘裱，形成鳞次相积的层次，右端装木轴。">
+            <defs>
+              <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <line x1="0" y1="0" x2="0" y2="8" stroke="#A6372B" stroke-width="1" opacity=".5"/>
+              </pattern>
+              <pattern id="brocadePat" width="18" height="18" patternUnits="userSpaceOnUse">
+                <rect width="18" height="18" fill="#233B40"/>
+                <path d="M9 2l7 7-7 7-7-7z" fill="none" stroke="#B89658" stroke-width="1" opacity=".75"/>
+                <circle cx="9" cy="9" r="1.6" fill="#B89658" opacity=".8"/>
+              </pattern>
+              <pattern id="silkPat" width="12" height="12" patternUnits="userSpaceOnUse">
+                <rect width="12" height="12" fill="#D9BD7C"/>
+                <path d="M0 6h12M6 0v12" stroke="#C09F57" stroke-width=".8"/>
+              </pattern>
+              <filter id="softShadow" x="-10%" y="-10%" width="120%" height="140%">
+                <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#3a2c18" flood-opacity=".22"/>
+              </filter>
+              <marker id="arrowInk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M0 1L9 5 0 9z" fill="#6E6454"/>
+              </marker>
+              <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M0 1L9 5 0 9z" fill="#A6372B"/>
+              </marker>
+            </defs>
+
+            <!-- 命纸（底纸） -->
+            <g class="g-base">
+              <rect x="46" y="170" width="998" height="170" rx="3" fill="#E7DABD" stroke="#1C1A17" stroke-opacity=".55" stroke-width="1.2"/>
+              <rect x="46" y="170" width="998" height="170" rx="3" fill="url(#hatch)" opacity=".12"/>
+            </g>
+
+            <!-- 包首（丝织品） -->
+            <g class="g-tail">
+              <rect x="46" y="170" width="104" height="170" rx="3" fill="url(#silkPat)" stroke="#1C1A17" stroke-opacity=".5"/>
+              <rect x="62" y="188" width="34" height="34" rx="4" fill="#A6372B" opacity=".88"/>
+              <text x="79" y="212" text-anchor="middle" font-size="22" fill="#F4EEE0" font-family="serif">鱗</text>
+              <rect x="102" y="236" width="26" height="26" rx="3" fill="none" stroke="#A6372B" stroke-width="2"/>
+              <text x="115" y="255" text-anchor="middle" font-size="15" fill="#A6372B" font-family="serif">韻</text>
+            </g>
+
+            <!-- 书叶 8..2（由下至上） -->
+            <g class="g-leaves">
+              <!-- 最底层 -->
+              <g class="leaf-l" data-i="8"><rect x="250" y="148" width="260" height="214" rx="2" fill="#EFE4CB" stroke="#1C1A17" stroke-opacity=".5"/><g stroke="#A6372B" stroke-width=".8" opacity=".5"><path d="M286 160v190M316 160v190M346 160v190M376 160v190M406 160v190M436 160v190M466 160v190M496 160v190"/><path d="M264 160h230M264 350h230"/></g></g>
+              <g class="leaf-l" data-i="7"><rect x="276" y="148" width="260" height="214" rx="2" fill="#EFE4CB" stroke="#1C1A17" stroke-opacity=".5"/><g stroke="#A6372B" stroke-width=".8" opacity=".5"><path d="M312 160v190M342 160v190M372 160v190M402 160v190M432 160v190M462 160v190M492 160v190M522 160v190"/><path d="M290 160h230M290 350h230"/></g></g>
+              <g class="leaf-l" data-i="6"><rect x="302" y="148" width="260" height="214" rx="2" fill="#EFE4CB" stroke="#1C1A17" stroke-opacity=".5"/><g stroke="#A6372B" stroke-width=".8" opacity=".5"><path d="M338 160v190M368 160v190M398 160v190M428 160v190M458 160v190M488 160v190M518 160v190M548 160v190"/><path d="M316 160h230M316 350h230"/></g></g>
+              <g class="leaf-l" data-i="5"><rect x="328" y="148" width="260" height="214" rx="2" fill="#EFE4CB" stroke="#1C1A17" stroke-opacity=".5"/><g stroke="#A6372B" stroke-width=".8" opacity=".5"><path d="M364 160v190M394 160v190M424 160v190M454 160v190M484 160v190M514 160v190M544 160v190M574 160v190"/><path d="M342 160h230M342 350h230"/></g></g>
+              <g class="leaf-l" data-i="4"><rect x="354" y="148" width="260" height="214" rx="2" fill="#EFE4CB" stroke="#1C1A17" stroke-opacity=".5"/><g stroke="#A6372B" stroke-width=".8" opacity=".5"><path d="M390 160v190M420 160v190M450 160v190M480 160v190M510 160v190M540 160v190M570 160v190M600 160v190"/><path d="M368 160h230M368 350h230"/></g></g>
+              <g class="leaf-l" data-i="3"><rect x="380" y="148" width="260" height="214" rx="2" fill="#EFE4CB" stroke="#1C1A17" stroke-opacity=".5"/><g stroke="#A6372B" stroke-width=".8" opacity=".5"><path d="M416 160v190M446 160v190M476 160v190M506 160v190M536 160v190M566 160v190M596 160v190M626 160v190"/><path d="M394 160h230M394 350h230"/></g></g>
+              <g class="leaf-l" data-i="2"><rect x="406" y="148" width="260" height="214" rx="2" fill="#EFE4CB" stroke="#1C1A17" stroke-opacity=".5"/><g stroke="#A6372B" stroke-width=".8" opacity=".5"><path d="M442 160v190M472 160v190M502 160v190M532 160v190M562 160v190M592 160v190M622 160v190M652 160v190"/><path d="M420 160h230M420 350h230"/></g><rect x="406" y="148" width="26" height="214" fill="#A6372B" opacity=".18"/></g>
+              <g class="leaf-l" data-i="1"><rect x="432" y="148" width="260" height="214" rx="2" fill="#F2E8D2" stroke="#1C1A17" stroke-opacity=".55"/><g stroke="#A6372B" stroke-width=".8" opacity=".55"><path d="M468 160v190M498 160v190M528 160v190M558 160v190M588 160v190M618 160v190M648 160v190M678 160v190"/><path d="M446 160h230M446 350h230"/></g><rect x="432" y="148" width="26" height="214" fill="#A6372B" opacity=".24"/></g>
+            </g>
+
+            <!-- 首页（全幅粘裱） -->
+            <g class="g-first" filter="url(#softShadow)">
+              <rect x="718" y="148" width="262" height="214" rx="2" fill="#F4EBD6" stroke="#1C1A17" stroke-opacity=".65" stroke-width="1.2"/>
+              <g stroke="#A6372B" stroke-width=".9" opacity=".7"><path d="M754 160v190M784 160v190M814 160v190M844 160v190M874 160v190M904 160v190M934 160v190M964 160v190"/><path d="M732 160h234M732 350h234"/></g>
+              <g fill="#1C1A17" opacity=".78" font-family="serif" font-size="13" text-anchor="middle">
+                <text x="876" y="186">東</text><text x="876" y="206">第</text><text x="876" y="226">一</text>
+                <text x="846" y="182">德</text><text x="846" y="199">紅</text><text x="846" y="216">反</text>
+                <text x="816" y="186">東</text><text x="816" y="206">同</text><text x="816" y="226">中</text><text x="816" y="246">蟲</text><text x="816" y="266">終</text>
+                <text x="786" y="186">忡</text><text x="786" y="206">崇</text><text x="786" y="226">嵩</text><text x="786" y="246">戎</text><text x="786" y="266">弓</text>
+                <text x="756" y="186">融</text><text x="756" y="206">雄</text><text x="756" y="226">穹</text><text x="756" y="246">窮</text><text x="756" y="266">馮</text>
+              </g>
+              <rect x="718" y="148" width="262" height="214" fill="url(#hatch)" opacity=".18"/>
+            </g>
+
+            <!-- 木轴 -->
+            <g class="g-roller">
+              <rect x="990" y="150" width="30" height="210" rx="8" fill="#5B3A22"/>
+              <rect x="994" y="150" width="8" height="210" rx="4" fill="#7C5332" opacity=".8"/>
+              <rect x="985" y="136" width="40" height="20" rx="7" fill="#B08A4A"/>
+              <rect x="985" y="354" width="40" height="20" rx="7" fill="#B08A4A"/>
+            </g>
+
+            <!-- 标注：尺寸 -->
+            <g class="anno">
+              <path d="M718 130v-22M980 130v-22M718 116h262" fill="none" stroke="#6E6454" stroke-width="1" marker-start="url(#arrowInk)" marker-end="url(#arrowInk)"/>
+              <text x="849" y="108" text-anchor="middle" font-size="14" fill="#3B352C">横约 47.8–49.4 cm</text>
+              <path d="M1018 148h26M1018 362h26M1032 148v214" fill="none" stroke="#6E6454" stroke-width="1" marker-start="url(#arrowInk)" marker-end="url(#arrowInk)"/>
+              <text x="1044" y="260" font-size="14" fill="#3B352C" transform="rotate(90 1044 260)" text-anchor="middle">纵约 25.5–26 cm</text>
+              <path d="M718 384h262" fill="none" stroke="#A6372B" stroke-width="1.2"/>
+              <text x="849" y="404" text-anchor="middle" font-size="14" fill="#A6372B">首页 · 单面书写 · 全幅粘裱</text>
+              <path d="M406 384h-90" fill="none" stroke="#A6372B" stroke-width="1.2"/>
+              <text x="352" y="404" text-anchor="middle" font-size="14" fill="#A6372B">后叶 · 仅右端纸边涂浆</text>
+              <text x="250" y="432" text-anchor="middle" font-size="13" fill="#6E6454">← 每叶向左错开约 1 cm，鳞次相积</text>
+              <path d="M1002 420c-30 0-46 12-46 26 0 10 9 16 18 12" fill="none" stroke="#6E6454" stroke-width="1.2" marker-end="url(#arrowInk)"/>
+              <text x="962" y="444" text-anchor="end" font-size="13" fill="#6E6454">自右向左卷起 · 如旋风</text>
+            </g>
+
+            <!-- 高亮覆盖层 -->
+            <rect class="hl hl-base" x="46" y="170" width="998" height="170" rx="3" fill="none" stroke="#A6372B" stroke-width="2.4" stroke-dasharray="6 5"/>
+            <rect class="hl hl-first" x="718" y="148" width="262" height="214" rx="2" fill="none" stroke="#A6372B" stroke-width="2.6"/>
+            <rect class="hl hl-first2" x="432" y="148" width="262" height="214" rx="2" fill="none" stroke="#A6372B" stroke-width="2.2" stroke-dasharray="5 4"/>
+            <rect class="hl hl-gap" x="406" y="140" width="52" height="230" rx="6" fill="#A6372B" fill-opacity=".1" stroke="#A6372B" stroke-width="2"/>
+            <rect class="hl hl-roller" x="982" y="132" width="46" height="246" rx="10" fill="none" stroke="#A6372B" stroke-width="2.4"/>
+            <rect class="hl hl-tail" x="46" y="170" width="104" height="170" rx="3" fill="none" stroke="#A6372B" stroke-width="2.4"/>
+          </svg>
+
+          <!-- 热点按钮 -->
+          <button class="hot" type="button" data-key="1" style="left:12%;top:62%" aria-label="查看说明：命纸"><b>1</b><span>命纸</span></button>
+          <button class="hot" type="button" data-key="2" style="left:80%;top:62%" aria-label="查看说明：首页全幅粘裱"><b>2</b><span>首页</span></button>
+          <button class="hot" type="button" data-key="3" style="left:46%;top:76%" aria-label="查看说明：错缝一厘米"><b>3</b><span>错缝</span></button>
+          <button class="hot" type="button" data-key="4" style="left:34%;top:24%" aria-label="查看说明：鳞次相积"><b>4</b><span>鳞次</span></button>
+          <button class="hot" type="button" data-key="5" style="left:92%;top:30%" aria-label="查看说明：木轴与卷收"><b>5</b><span>木轴</span></button>
+        </div>
+
+        <aside class="anatomy-panel" id="anatomyPanel" aria-live="polite">
+          <div class="ap-index" id="apIndex">03</div>
+          <h4 class="ap-title" id="apTitle">错缝约 1 厘米</h4>
+          <p class="ap-text" id="apText">其余书叶只在右端纸边涂浆，依次向左错开约一厘米，粘在命纸上。叶与叶像屋瓦、鱼鳞般层层相叠——这“一厘米”，正是整卷书能够逐页翻飞的关键。</p>
+          <div class="ap-meta" id="apMeta">关键词 · 错缝 / 纸边涂浆 / 鳞次相积</div>
+        </aside>
+      </div>
+      <p class="fig-note">结构示意为作者据文献与实物形制绘制的示意图，非测绘图；尺寸据故宫博物院资料。</p>
+    </div>
+
+    <!-- 从卷到册 -->
+    <div class="evo reveal" aria-label="从卷轴装到册页装的演变">
+      <h3 class="evo-title">从“卷”到“册” <span>· 龙鳞装所在的位置</span></h3>
+      <ol class="evo-list">
+        <li class="evo-item">
+          <span class="evo-ico" aria-hidden="true">
+            <svg viewBox="0 0 72 52" width="72" height="52" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="10" y="16" width="44" height="22" rx="11"/><path d="M54 16v22M62 20v14"/><path d="M15 27h30" stroke-dasharray="3 4"/></svg>
+          </span>
+          <b>卷轴装</b><span class="evo-era">汉—唐 · 主流</span>
+          <p>长卷舒卷，气象堂皇；但翻检一字，须展卷数尺。</p>
+        </li>
+        <li class="evo-item is-here">
+          <span class="evo-ico" aria-hidden="true">
+            <svg viewBox="0 0 72 52" width="72" height="52" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="8" y="18" width="52" height="22" rx="2"/><path d="M22 18v-7M30 18V9M38 18V9M46 18v-7M54 18V9"/><path d="M54 8l4 10M8 29h44" stroke-dasharray="2 3"/></svg>
+          </span>
+          <b>龙鳞装</b><span class="evo-era">唐 · 过渡</span>
+          <p>保留卷轴外形，书叶鳞次相叠，可逐页翻检，收卷如旋风。</p>
+        </li>
+        <li class="evo-item">
+          <span class="evo-ico" aria-hidden="true">
+            <svg viewBox="0 0 72 52" width="72" height="52" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 10h32v32H20z"/><path d="M12 16h32v32H12z" /><path d="M34 10l6 4-6 4"/></svg>
+          </span>
+          <b>经折装</b><span class="evo-era">唐后期 · 演变</span>
+          <p>一正一反折成长方形册子，首尾加硬板，翻检更便。</p>
+        </li>
+        <li class="evo-item">
+          <span class="evo-ico" aria-hidden="true">
+            <svg viewBox="0 0 72 52" width="72" height="52" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="18" y="10" width="38" height="32" rx="1.5"/><path d="M18 10v32"/><path d="M26 10v32" stroke-dasharray="1 3"/><path d="M47 10v32" stroke-dasharray="1 3"/><path d="M18 16h20M18 22h20"/></svg>
+          </span>
+          <b>册页装</b><span class="evo-era">宋以后 · 主流</span>
+          <p>蝴蝶装、包背装、线装相继而行，现代书籍由此而来。</p>
+        </li>
+      </ol>
+      <p class="fig-note">演变脉络综合自故宫博物院资料及古籍装帧通识；龙鳞装是“卷”与“册”之间一次未竟却惊艳的尝试。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ 第二展厅 · 千年流转 ═══════════════ -->
+<section class="section sec-history" id="history" aria-labelledby="historyTitle">
+  <div class="hist-pin" id="histPin">
+    <div class="wrap hist-head">
+      <header class="sec-head reveal">
+        <div class="sec-mark"><span class="sec-seal">史</span><span class="sec-no">第二展厅</span></div>
+        <h2 class="sec-title" id="historyTitle">一卷书的一千三百年</h2>
+        <p class="sec-sub">从唐人的抄本，到宋人的题跋，再到今日的复原</p>
+      </header>
+    </div>
+    <div class="hist-viewport" id="histViewport">
+      <div class="hist-track" id="histTrack">
+        <article class="hist-item">
+          <div class="hi-top"><span class="hi-year">601</span><span class="hi-era">隋 · 仁寿元年</span></div>
+          <h3>《切韵》成书</h3>
+          <p>颜之推、陆法言等撰成《切韵》五卷，收字一万二千余。后来那部龙鳞装孤本，正是以此为底本增订而成。</p>
+          <span class="hi-dot"></span>
+        </article>
+        <article class="hist-item">
+          <div class="hi-top"><span class="hi-year">706<small>—</small>742</span><span class="hi-era">唐 · 神龙二年至天宝前</span></div>
+          <h3>《刊谬补缺切韵》成书</h3>
+          <p>王仁昫刊正补注、增收约六千余字，并增立两韵。据唐兰考证，书成于神龙二年之后、天宝之前。</p>
+          <span class="hi-dot"></span>
+        </article>
+        <article class="hist-item is-legend">
+          <div class="hi-top"><span class="hi-year">太和</span><span class="hi-era">唐 · 传说</span></div>
+          <h3>吴彩鸾日书《唐韵》</h3>
+          <p>《宣和书谱》载：仙女吴彩鸾谪居人间，为糊口“日书《唐韵》一部”，小楷遒丽。后世遂以“吴彩鸾”称此卷。</p>
+          <span class="hi-dot"></span>
+        </article>
+        <article class="hist-item">
+          <div class="hi-top"><span class="hi-year">宣和</span><span class="hi-era">北宋 · 1119—1125</span></div>
+          <h3>散页装成手卷</h3>
+          <p>原为散页，宣和年间裱成手卷，入藏宋内府，卷首、卷末钤宋宣和玺印。今日所见的鳞次形制，至迟由此定型。</p>
+          <span class="hi-dot"></span>
+        </article>
+        <article class="hist-item">
+          <div class="hi-top"><span class="hi-year">南宋</span><span class="hi-era">十二世纪</span></div>
+          <h3>“皆旋风叶”</h3>
+          <p>张邦基《墨庄漫录》记：“今世间所传《唐韵》犹有，皆旋风叶。字画清劲，人家往往有之。”</p>
+          <span class="hi-dot"></span>
+        </article>
+        <article class="hist-item">
+          <div class="hi-top"><span class="hi-year">元</span><span class="hi-era">十三—十四世纪</span></div>
+          <h3>“龙鳞楷韵”</h3>
+          <p>王恽《玉堂嘉话》记作“吴彩鸾龙鳞楷韵”。“龙鳞”二字，自此成为这种装帧最形象的名字。</p>
+          <span class="hi-dot"></span>
+        </article>
+        <article class="hist-item">
+          <div class="hi-top"><span class="hi-year">1398</span><span class="hi-era">明 · 洪武三十一年</span></div>
+          <h3>重装，存其旧制</h3>
+          <p>四月初九日重装，前隔水题“洪武三十一年四月初九日重装”，署“裱褙匠曹观”；卷末有明初文臣宋濂跋。</p>
+          <span class="hi-dot"></span>
+        </article>
+        <article class="hist-item">
+          <div class="hi-top"><span class="hi-year">清</span><span class="hi-era">十八世纪</span></div>
+          <h3>入藏内府，著录石渠</h3>
+          <p>钤乾隆诸玺，《石渠宝笈初编》著录为“唐吴彩鸾书唐韵”。一册唐写本，被视为稀世之珍。</p>
+          <span class="hi-dot"></span>
+        </article>
+        <article class="hist-item is-dark">
+          <div class="hi-top"><span class="hi-year">清亡后</span><span class="hi-era">二十世纪初</span></div>
+          <h3>携出宫禁，散佚民间</h3>
+          <p>溥仪将其携出宫，流散在外。孤本命运，一度悬于风雨。</p>
+          <span class="hi-dot"></span>
+        </article>
+        <article class="hist-item">
+          <div class="hi-top"><span class="hi-year">1947</span><span class="hi-era">民国三十六年</span></div>
+          <h3>故宫购回，影印刊行</h3>
+          <p>故宫博物院将其购回并影印出版，附唐兰《跋》，改题《唐写本王仁煦刊谬补缺切韵》。</p>
+          <span class="hi-dot"></span>
+        </article>
+        <article class="hist-item">
+          <div class="hi-top"><span class="hi-year">1981</span><span class="hi-era">当代 · 学术正名</span></div>
+          <h3>考辨“旋风装”</h3>
+          <p>李致忠发表《古书“旋风装”考辨》，以这件实物论证：打开时形似龙鳞，故称龙鳞装；收卷时宛如旋风，故称旋风装。</p>
+          <span class="hi-dot"></span>
+        </article>
+        <article class="hist-item is-bright">
+          <div class="hi-top"><span class="hi-year">2010</span><span class="hi-era">当代 · 技艺重现</span></div>
+          <h3>第一部复原龙鳞装</h3>
+          <p>书籍设计师张晓栋历时两年半，完成龙鳞装《三十二篆金刚经》。此后他开创“经龙装”“千页”等，获二十余项发明专利。</p>
+          <span class="hi-dot"></span>
+        </article>
+        <article class="hist-item is-now">
+          <div class="hi-top"><span class="hi-year">今</span><span class="hi-era">故宫博物院</span></div>
+          <h3>唯一孤本，静候知音</h3>
+          <p>《刊谬补缺切韵》是现存唯一完整的古代龙鳞装实物，被视为研究中国古籍装帧演变最珍贵的实证。</p>
+          <span class="hi-dot"></span>
+        </article>
+      </div>
+    </div>
+    <div class="wrap hist-foot">
+      <div class="hist-bar"><span id="histBar"></span></div>
+      <div class="hist-foot-row">
+        <span class="hist-tip" id="histTip">左右滚动，沿时间的长卷前行 <i>→</i></span>
+        <span class="hist-src">史料综合自故宫博物院官网、李致忠《古书“旋风装”考辨》（1981）、《墨庄漫录》《玉堂嘉话》《宣和书谱》及《人民画报》2021 年报道。</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ 第三展厅 · 一卷孤本 ═══════════════ -->
+<section class="section sec-relic" id="relic" aria-labelledby="relicTitle">
+  <div class="wrap">
+    <header class="sec-head on-dark reveal">
+      <div class="sec-mark"><span class="sec-seal">珍</span><span class="sec-no">第三展厅 · 故宫博物院藏</span></div>
+      <h2 class="sec-title" id="relicTitle">一卷孤本，<em>鳞次千年</em></h2>
+      <p class="sec-sub">《刊谬补缺切韵》——现存唯一完整的古代龙鳞装实物</p>
+    </header>
+
+    <div class="relic-grid">
+      <figure class="plate plate-hero reveal" data-full="assets/img/artifact-scale.jpg" data-caption="图版一 · 展开状态下的书叶，鳞次相积。叶上横置蓝色比例尺（约 10 厘米）。故宫博物院藏。">
+        <button class="plate-btn" type="button" aria-label="放大查看图版一：展开的龙鳞装书叶">
+          <span class="plate-frame">
+            <img src="assets/img/artifact-scale.jpg" alt="故宫博物院藏《刊谬补缺切韵》展开状态实拍：书叶鳞次相错竖立如鳞，叶上横置蓝色比例尺，左侧为带鉴藏印的黄色隔水" loading="lazy" width="960" height="754">
+          </span>
+          <span class="plate-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M8.5 11h5M11 8.5v5"/></svg>放大</span>
+        </button>
+        <figcaption><b>图版一</b>　展开的书叶，鳞次相积。书叶如鳞片般竖立相叠，叶上横置比例尺。<span>故宫博物院藏 · 官网专题图</span></figcaption>
+      </figure>
+
+      <div class="relic-side">
+        <div class="relic-intro reveal">
+          <p class="lead-p">它旧题“唐吴彩鸾写本”，是韵书《刊谬补缺切韵》的唐代写本；原为散页，北宋宣和年间裱成手卷，明洪武年间重装，1947 年由故宫博物院购回。</p>
+          <p>全卷二十四叶，首页单面书写，其余二十三叶两面书写，共四十七面。每面朱栏，小楷精整，每行三十五字上下，自第九叶“耕”韵起为三十六行——翻开它，就是翻开一部唐人审音辨韵的字书。</p>
+        </div>
+        <dl class="specs reveal">
+          <div><dt>名称</dt><dd>《刊谬补缺切韵》五卷<small>旧题《唐吴彩鸾书唐韵》</small></dd></div>
+          <div><dt>撰者</dt><dd>唐 · 王仁昫撰　长孙讷言注　裴务齐正字</dd></div>
+          <div><dt>写本</dt><dd>旧题唐吴彩鸾写本 · 素笺厚纸本<small>相传吴彩鸾日书《唐韵》一部</small></dd></div>
+          <div><dt>装帧</dt><dd>龙鳞装（旋风装）· 朱栏小楷</dd></div>
+          <div><dt>体量</dt><dd>24 叶 · 47 面<small>首页单面书，余 23 叶两面书</small></dd></div>
+          <div><dt>行款</dt><dd>每面 35 行，第 9 叶“耕”起 36 行，行字数不等</dd></div>
+          <div><dt>尺寸</dt><dd>每面纵 25.5–26 cm，横 47.8–49.4 cm</dd></div>
+          <div><dt>递藏</dt><dd>宋宣和内府 → 清内府 → 1947 年故宫博物院购回</dd></div>
+          <div><dt>现藏</dt><dd>故宫博物院</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <div class="plates-row">
+      <figure class="plate reveal" data-full="assets/img/artifact-leaf-seals.jpg" data-caption="图版二 · 书叶墨迹与鉴藏印。小楷满纸，朱印累累，是历代珍藏的痕迹。故宫博物院藏。">
+        <button class="plate-btn" type="button" aria-label="放大查看图版二">
+          <span class="plate-frame"><img src="assets/img/artifact-leaf-seals.jpg" alt="《刊谬补缺切韵》书叶局部，满纸小楷墨迹，钤有朱红鉴藏印" loading="lazy" width="960" height="716"></span>
+        </button>
+        <figcaption><b>图版二</b>　书叶墨迹与鉴藏印<span>故宫博物院藏 · 官网专题图</span></figcaption>
+      </figure>
+      <figure class="plate reveal" data-full="assets/img/artifact-leaf-a.jpg" data-caption="图版三 · 书叶内页（局部）。朱栏小楷，行距紧密；叶左可见装裱叠压的痕迹。故宫博物院藏。">
+        <button class="plate-btn" type="button" aria-label="放大查看图版三">
+          <span class="plate-frame"><img src="assets/img/artifact-leaf-a.jpg" alt="《刊谬补缺切韵》内页书影：朱栏小楷密布，左侧可见叠压装裱痕迹" loading="lazy" width="960" height="462"></span>
+        </button>
+        <figcaption><b>图版三</b>　书叶内页：朱栏小楷，行款紧密<span>故宫博物院藏 · 官网专题图</span></figcaption>
+      </figure>
+      <figure class="plate reveal" data-full="assets/img/artifact-leaf-b.jpg" data-caption="图版四 · 书叶内页（局部）。每面三十五至三十六行，行字数不等，字画清劲——正合宋人“字画清劲”之评。故宫博物院藏。">
+        <button class="plate-btn" type="button" aria-label="放大查看图版四">
+          <span class="plate-frame"><img src="assets/img/artifact-leaf-b.jpg" alt="《刊谬补缺切韵》另一开书影，可见韵目与密集小楷注文" loading="lazy" width="960" height="462"></span>
+        </button>
+        <figcaption><b>图版四</b>　书叶内页：韵目与注文相间<span>故宫博物院藏 · 官网专题图</span></figcaption>
+      </figure>
+      <figure class="plate reveal" data-full="assets/img/artifact-silk-seals.jpg" data-caption="图版五 · 包首绢面与历代鉴藏玺印（局部）。宋宣和、清乾隆诸玺累累相叠，见证此卷近千年的递藏。故宫博物院藏。">
+        <button class="plate-btn" type="button" aria-label="放大查看图版五">
+          <span class="plate-frame"><img src="assets/img/artifact-silk-seals.jpg" alt="《刊谬补缺切韵》包首素绢与历代朱红鉴藏大印" loading="lazy" width="960" height="452"></span>
+        </button>
+        <figcaption><b>图版五</b>　包首绢面与历代鉴藏玺印<span>故宫博物院藏 · 官网专题图</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="relic-note reveal">
+      <span class="rn-seal">注</span>
+      <p><b>关于图版：</b>本厅五幅图版均取自故宫博物院官网《刊谬补缺切韵》专题页，仅作课程学习与非商业展示，版权归故宫博物院所有。<b>关于摹绘：</b>卷首互动书卷及后文“装帧工坊”中的书叶，为作者依韵书体例以数字方式摹绘的示意，并非原件影像。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ 第四展厅 · 鳞从何来 ═══════════════ -->
+<section class="section sec-craft" id="craft" aria-labelledby="craftTitle">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <div class="sec-mark"><span class="sec-seal">工</span><span class="sec-no">第四展厅 · 装帧工序</span></div>
+      <h2 class="sec-title" id="craftTitle">一叶一鳞，<em>皆有次序</em></h2>
+      <p class="sec-sub">四道工序，把散页变成一卷会呼吸的书</p>
+    </header>
+
+    <div class="craft-grid">
+      <ol class="steps reveal" id="steps">
+        <li class="step" data-step="1">
+          <button type="button" class="step-btn" aria-expanded="true">
+            <span class="step-no">一</span><span class="step-name">备纸裁底</span><i class="step-arrow" aria-hidden="true"></i>
+          </button>
+          <div class="step-body"><p>以比书叶略宽的长条厚纸作底纸，古称“命纸”。按书叶数目裁定长短；书叶用素笺厚纸，两面书写，朱栏小楷。</p></div>
+        </li>
+        <li class="step" data-step="2">
+          <button type="button" class="step-btn" aria-expanded="false">
+            <span class="step-no">二</span><span class="step-name">错缝粘叶</span><i class="step-arrow" aria-hidden="true"></i>
+          </button>
+          <div class="step-body"><p>首页全幅粘裱于命纸右端；其余各叶仅在右端纸边涂浆，向左逐叶错开约一厘米粘牢，层叠如鳞。</p></div>
+        </li>
+        <li class="step" data-step="3">
+          <button type="button" class="step-btn" aria-expanded="false">
+            <span class="step-no">三</span><span class="step-name">镶裱砑光</span><i class="step-arrow" aria-hidden="true"></i>
+          </button>
+          <div class="step-body"><p>底纸四周镶丝织品，背面再裱两层宣纸，绷平、砑光，使卷面平挺，书叶舒展而不卷翘。</p></div>
+        </li>
+        <li class="step" data-step="4">
+          <button type="button" class="step-btn" aria-expanded="false">
+            <span class="step-no">四</span><span class="step-name">装轴卷收</span><i class="step-arrow" aria-hidden="true"></i>
+          </button>
+          <div class="step-body"><p>右端装木轴，左端装细木条。收藏时自右向左卷起，书叶鳞次向同一方向旋转，宛如旋风——是为“旋风装”。</p></div>
+        </li>
+      </ol>
+
+      <div class="bench reveal" id="bench">
+        <div class="bench-head">
+          <h3>装帧工坊 <span>· 亲手粘一函</span></h3>
+          <span class="bench-count"><b id="benchCount">0</b> / <span id="benchTotal">10</span> 叶</span>
+        </div>
+        <div class="bench-stage" id="benchStage" aria-label="装帧工坊演示区">
+          <div class="bench-base" id="benchBase">
+            <div class="bench-brocade top"></div>
+            <div class="bench-brocade bottom"></div>
+            <div class="bench-ruler" id="benchRuler" aria-hidden="true"></div>
+          </div>
+          <div class="bench-leaves" id="benchLeaves"></div>
+          <div class="bench-roll" id="benchRoll" aria-hidden="true">
+            <span class="bench-roll-slip">龍鱗</span>
+          </div>
+          <div class="bench-swirl" id="benchSwirl" aria-hidden="true">
+            <svg viewBox="0 0 200 200" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M100 100c0-14 18-18 26-8 12 15-2 36-22 36-28 0-46-24-44-52 3-36 38-58 74-50 44 10 66 58 52 102-14 44-66 68-112 50"/></svg>
+          </div>
+        </div>
+        <div class="bench-bar">
+          <p class="bench-tip" id="benchTip">先裁好命纸。点击「粘一叶」，把书叶一叶一叶粘上去。</p>
+          <div class="bench-actions">
+            <button class="btn-solid" id="btnPaste" type="button">粘一叶</button>
+            <button class="btn-ghost" id="btnAuto" type="button">自动演示</button>
+            <button class="btn-ghost" id="btnBenchRoll" type="button" disabled>收卷</button>
+            <button class="btn-ghost" id="btnBenchReset" type="button">重来</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="fig-note">工序据故宫博物院资料及传统龙鳞装工艺记述整理；不同复原者在细节上略有差异。工坊演示为简化示意。</p>
+  </div>
+</section>
+
+<!-- ═══════════════ 第五展厅 · 当代鳞光 ═══════════════ -->
+<section class="section sec-legacy" id="legacy" aria-labelledby="legacyTitle">
+  <div class="wrap">
+    <header class="sec-head on-dark reveal">
+      <div class="sec-mark"><span class="sec-seal">承</span><span class="sec-no">第五展厅 · 当代传承</span></div>
+      <h2 class="sec-title" id="legacyTitle">尘封之后，<em>鳞光未熄</em></h2>
+      <p class="sec-sub">一个人，用两年半，让失传的技艺重新舒展</p>
+    </header>
+
+    <div class="legacy-grid">
+      <div class="legacy-story reveal">
+        <p class="lead-p">技艺一度失传，实物仅余故宫一孤本。2008 年起，书籍设计师张晓栋查证故宫专家、古画修复学者与印后专家，历经无数次试验，于 2010 年完成第一部龙鳞装书《三十二篆金刚经》。</p>
+        <p>此后十余年，他恢复并改进唐代龙鳞装技艺，获二十余项国家发明专利；2019 年以特邀参展艺术家身份参加威尼斯艺术双年展。他还将经折装与龙鳞装合而为一，创“经龙装”，并延伸出“千页”纸雕系列。</p>
+        <ul class="legacy-facts">
+          <li><b>两年半</b><span>首部龙鳞装复原之作</span></li>
+          <li><b>20+</b><span>国家发明专利</span></li>
+          <li><b>73.4 米</b><span>《三十二篆金刚经》若以手卷展开的长度；龙鳞装成书总长约 8 米，卷起直径约 12 厘米</span></li>
+          <li><b>2019</b><span>威尼斯艺术双年展特邀参展</span></li>
+        </ul>
+      </div>
+
+      <div class="legacy-quote reveal">
+        <p class="lq-mark" aria-hidden="true">“</p>
+        <blockquote>打开龙鳞装《三十二篆金刚经》的时候，就像一条五彩的金龙。如果有风的话，页子会轻轻地舞动，上面的画就像活起来了。</blockquote>
+        <cite>—— 张晓栋 · 龙鳞装非遗代表性传承人</cite>
+      </div>
+    </div>
+
+    <!-- 鳞光带 -->
+    <div class="sheen reveal" id="sheen" aria-label="鳞光装饰带：如龙鳞层叠的彩色纸页">
+      <div class="sheen-scales" aria-hidden="true"></div>
+      <div class="sheen-light" aria-hidden="true"></div>
+      <p class="sheen-cap">「 我把书称为穿越时空的宇宙飞船。 」<span>—— 张晓栋</span></p>
+    </div>
+
+    <div class="works">
+      <article class="work reveal">
+        <span class="work-no">壹</span>
+        <h3>龙鳞装《三十二篆金刚经》</h3>
+        <p class="work-meta">2010 · 龙鳞装</p>
+        <p>历时两年半完成的第一部复原之作。特殊装订的一面书页仿佛整齐排列的鳞片，轻轻翻动，一幅画慢慢隐去，另一幅画渐渐显形。</p>
+      </article>
+      <article class="work reveal">
+        <span class="work-no">贰</span>
+        <h3>经龙装《清·孙温绘程甲本图文典藏版红楼梦》</h3>
+        <p class="work-meta">历时四年 · 经折装 × 龙鳞装</p>
+        <p>把经折装与龙鳞装两种装帧艺术合为一体，取各自之长，成全新的书籍形态——“经龙装”。</p>
+      </article>
+      <article class="work reveal">
+        <span class="work-no">叁</span>
+        <h3>“千页”系列 ·《大观园》《法海寺壁画》</h3>
+        <p class="work-meta">继龙鳞装、经龙装之后的纸雕探索</p>
+        <p>以层叠纸页为笔触，把“纸雕”重新演绎：每一页都是一层光影，合起来才见全貌。</p>
+      </article>
+    </div>
+    <p class="fig-note on-dark">本厅内容据《人民画报》2021 年《张晓栋与“龙鳞装”书》报道及公开资料整理；作品图版未使用，仅以文字与图形致意。</p>
+  </div>
+</section>
+
+<!-- ═══════════════ 尾厅 · 创作说明 ═══════════════ -->
+<section class="section sec-coda" id="coda" aria-labelledby="codaTitle">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <div class="sec-mark"><span class="sec-seal">跋</span><span class="sec-no">尾厅 · 创作说明</span></div>
+      <h2 class="sec-title" id="codaTitle">展卷成鳞，<em>收卷成风</em></h2>
+      <p class="sec-sub">龙鳞装线上特展 · 创作说明（约 500 字）</p>
+    </header>
+
+    <div class="coda-grid">
+      <article class="statement reveal" id="statement">
+        <p class="st-first">龙鳞装是唐代出现的一种书籍装帧形式，处在卷轴装向册页装过渡的节点：以厚纸为底，书叶鳞次相错粘裱，展卷时如龙鳞舒开，收卷时如旋风回旋。它存世仅故宫博物院藏《刊谬补缺切韵》一孤本，经当代传承人张晓栋复原，这门技艺才重新被看见。选择它，是因为“展”与“收”这对动作，本身就适合用网页来表达。</p>
+        <p>作品以“一卷长卷”为叙事线索，设序厅、形制、流变、孤本、工序、新生、后记七部分。序厅把观众的手放上卷轴：拖动即可展卷，点击书叶便能逐页翻飞，直至“展卷至末，仍合为一卷”，再以旋风之势收拢；网页不是把纸书搬上屏幕，而是让“卷、展、翻、收”重新成为手的动作。“装帧工坊”则请观众亲手粘叶、收卷，把工序变成一次可以试错的小实验。书叶文字依韵书体例以数字摹绘，并明确标注非原件；孤本一厅使用故宫博物院官网原件图版，辅以尺寸、行款与递藏信息，力求数字演绎与史料实证分开而不失真。</p>
+        <p>视觉以素笺米色、松烟墨、朱砂朱栏与黛青为主色，呼应原件浅米色厚纸、朱栏小楷与历代朱印；思源宋体、霞鹜文楷、马善政毛笔楷书分别承担标题、书叶与题句，形成古今对话。版面适配手机与减少动效偏好，翻叶配以轻响，音效取自开源样本。资料与图版均注明出处，仅作课程学习与非商业展示。</p>
+        <div class="st-sign">
+          <span class="st-sign-text">二〇二六年冬 · 课程期末作业 · 数字记录作品</span>
+          <span class="st-seal" aria-hidden="true"><i>鳞</i><i>光</i><i>千</i><i>年</i></span>
+        </div>
+      </article>
+
+      <aside class="credits reveal">
+        <div class="credit-block">
+          <h3>图版出处</h3>
+          <ul>
+            <li>故宫博物院官网专题《刊谬补缺切韵》图版五幅（图版一至五）</li>
+            <li>版权归故宫博物院所有，仅用于课程学习与非商业展示</li>
+          </ul>
+        </div>
+        <div class="credit-block">
+          <h3>文献与资料</h3>
+          <ul>
+            <li>故宫博物院官网《刊谬补缺切韵》词条、专题页及《故宫博物院院刊》相关论文</li>
+            <li>李致忠《古书“旋风装”考辨》，《文物》1981 年</li>
+            <li>宋 · 张邦基《墨庄漫录》；元 · 王恽《玉堂嘉话》；《宣和书谱》；《石渠宝笈初编》</li>
+            <li>《人民画报》2021 年第 4 期《张晓栋与“龙鳞装”书》</li>
+            <li>书格论坛资料帖（尺寸、行款转引《故宫博物院藏品大系·书法编》）</li>
+          </ul>
+        </div>
+        <div class="credit-block">
+          <h3>制作说明</h3>
+          <ul>
+            <li>单页静态展览，全部资源本地化，无需联网即可观看</li>
+            <li>字体：思源宋体、霞鹜文楷、马善政毛笔楷书（均为 SIL OFL 开源字体，已子集嵌入）</li>
+            <li>动效：核心“展卷 / 翻叶”为手写弹簧物理；入场与时间轴使用 GSAP 3（本地）</li>
+            <li>音效：Kenney Interface Sounds（CC0）</li>
+          </ul>
+        </div>
+        <button class="btn-ghost to-top" id="toTop" type="button">回到卷首 ↑</button>
+      </aside>
+    </div>
+  </div>
+  <footer class="site-foot">
+    <div class="wrap foot-row">
+      <span>龙鳞装 · 线上特展</span>
+      <span class="foot-dot">·</span>
+      <span>展卷成鳞，收卷成风</span>
+      <span class="foot-dot">·</span>
+      <span>课程期末作业 · 非商业学习作品</span>
+    </div>
+  </footer>
+</section>
+
+</main>
+
+<!-- 图片放大灯箱 -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图版放大查看" hidden>
+  <div class="lb-backdrop" data-close></div>
+  <figure class="lb-box">
+    <button class="lb-close" type="button" data-close aria-label="关闭放大图">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <img id="lbImg" src="" alt="">
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+</div>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
