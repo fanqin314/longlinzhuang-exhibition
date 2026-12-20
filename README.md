@@ -1,6 +1,6 @@
 # 展卷成鳞，收卷成风 · 龙鳞装线上特展
 
-> **在线观展入口（点击下面这个链接即可观看）：<https://fanqin314.github.io/longlinzhuang/>**
+> **在线观展入口（点击下面这个链接即可观看）：<https://fanqin314.github.io/longlinzhuang-exhibition/>**
 
 > 非物质文化遗产「龙鳞装」数字记录作品（课程期末作业 · 选项 C）
 
@@ -10,8 +10,8 @@
 
 | 想做什么 | 点哪里 |
 | --- | --- |
-| 直接在线看展（推荐，手机/电脑均可） | 点击本页顶部蓝色链接，或直接访问：**<https://fanqin314.github.io/longlinzhuang/>** |
-| 在 GitHub 仓库页里找入口 | 在仓库首页右侧 **About → Website** 处点击 `fanqin314.github.io/longlinzhuang` |
+| 直接在线看展（推荐，手机/电脑均可） | 点击本页顶部蓝色链接，或直接访问：**<https://fanqin314.github.io/longlinzhuang-exhibition/>** |
+| 在 GitHub 仓库页里找入口 | 在仓库首页右侧 **About → Website** 处点击 `fanqin314.github.io/longlinzhuang-exhibition` |
 | 离线观看 | 下载本仓库后，双击打开 [`index.html`](index.html) 即可，全部资源本地化，**无需联网** |
 
 ## 展览看点
